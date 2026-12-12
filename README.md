@@ -308,7 +308,7 @@ Investigate platforms, extract data, and monitor activity.
 | Twint | Advanced Twitter scraping (no API required) | https://github.com/twintproject/twint |
 | Osintgram | Instagram OSINT tool | https://github.com/Datalux/Osintgram |
 | Namechk | Bulk username availability checker | https://namechk.com |
-| UserSearch.org | Username search across social networks | https://usersearch.org |
+| UserSearch.com | Username search across social networks | https://usersearch.com/ |
 | Hootsuite | Social media management and monitoring | https://www.hootsuite.com |
 | Mention | Real-time social media tracking | https://mention.com/en |
 | Brandwatch | Enterprise social listening | https://www.brandwatch.com |
