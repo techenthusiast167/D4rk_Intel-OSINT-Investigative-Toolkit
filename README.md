@@ -544,6 +544,7 @@ Remove personal data and monitor exposure.
 | Smart911 | Emergency profile system | https://smart911.com |
 | Aura | Identity theft protection | https://buy.aura.com |
 | Optery | Data broker removal service | https://www.optery.com |
+| f\*ck data brokers | Free, local open-source data broker opt-out and deletion tool ([source](https://github.com/gary23w/f-ck_data_brokers)) | https://databrokers.dev/ |
 | LifeLock | Identity theft monitoring | https://lifelock.norton.com |
 | DeleteMe | Personal information removal | https://joindeleteme.com |
 | 360 Privacy | Digital footprint cleanup | https://www.360privacy.io |
