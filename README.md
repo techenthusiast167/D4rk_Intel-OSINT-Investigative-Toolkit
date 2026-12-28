@@ -182,6 +182,7 @@ Identify individuals, verify contact information, and map relationships.
 | LZL Tool | Phone number caller ID utility | https://www.lzltool.com/phone-ud-caller |
 | IP138 | Chinese IP and phone lookup | https://ip138.com |
 | Cache DigitalDigging | Cached web page viewer | https://cache.digitaldigging.org |
+| Deleted Tweets Finder | Multi-host Wayback Machine X/Twitter archive lookup, live vs. deleted check & 64-bit Snowflake UTC decoder (no X login) | https://deletedtweetsfinder.com |
 | ID Crawl | Deep web identity search | https://www.idcrawl.com |
 | 411 | Directory assistance and people search | https://www.411.com |
 | Spokeo | Social media and public records aggregator | https://www.spokeo.com |
